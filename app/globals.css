@@ -1,0 +1,86 @@
+/* @import CSS 표준 문법 
+  다른 스타일시트를 임포트
+*/
+@import "tailwindcss";
+
+/* Tailwindcss의 기본 레이어 */
+@layer base {
+  body {
+    @apply bg-amber-100 m-4 text-[1rem];
+  }
+}
+@layer components {
+  .post-form {
+    @apply flex flex-col gap-3 max-w-md;
+  }
+  .post-form label {
+    @apply flex flex-col gap-1;
+  }
+  .post-form input,
+  .post-form textarea,
+  .post-form button {
+    @apply border border-gray-400 rounded px-2 py-1;
+  }
+  .post-form input,
+  .post-form textarea {
+    @apply w-full;
+  }
+  .post-form button {
+    @apply self-start;
+  }
+
+  /* 회원 목록 (가로 리스트) */
+  .member-list {
+    @apply mx-auto max-w-4xl p-6;
+  }
+  .member-list h1 {
+    @apply mb-4 text-2xl font-bold;
+  }
+  .member-empty {
+    @apply text-gray-500;
+  }
+  .member-table {
+    @apply divide-y divide-gray-200 rounded-lg border border-gray-200;
+  }
+  .member-row {
+    @apply flex items-center gap-4 px-4 py-3 hover:bg-gray-50;
+  }
+  .member-row.member-head {
+    @apply bg-gray-100 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100;
+  }
+  .member-id {
+    @apply w-16 text-gray-500;
+  }
+  .member-name {
+    @apply w-32 font-medium;
+  }
+  .member-email {
+    @apply flex-1 truncate text-gray-700;
+  }
+  .member-date {
+    @apply w-32 text-right text-sm text-gray-500;
+  }
+  .member-head span {
+    @apply text-gray-700 font-semibold;
+  }
+
+  /* 회원가입 폼 */
+  .signup-form {
+    @apply mx-auto mt-6 flex max-w-md flex-col gap-4 rounded-lg border border-gray-200 bg-white p-6 shadow-sm;
+  }
+  .signup-form h1 {
+    @apply text-2xl font-bold;
+  }
+  .signup-form label {
+    @apply flex flex-col gap-1 text-sm font-medium text-gray-700;
+  }
+  .signup-form input {
+    @apply w-full rounded border border-gray-400 px-3 py-2 text-base font-normal focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-200;
+  }
+  .signup-form button {
+    @apply mt-2 rounded bg-amber-500 px-4 py-2 font-semibold text-white hover:bg-amber-600 disabled:cursor-not-allowed disabled:bg-gray-400;
+  }
+  .signup-message {
+    @apply min-h-5 text-sm text-red-600;
+  }
+}
