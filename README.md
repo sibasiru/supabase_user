@@ -1,36 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 회원 테이블 생성 완료
 
-## Getting Started
+# 회원 리스트 출력 완료
 
-First, run the development server:
+# 회원 가입 구현 완료
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+# 회원 정보 수정 구현 완료(도전 과제 제외)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+# 회원 정보 제거 구현 완료
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 어려웠던 점..
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### members.ts와 action.ts를 뭐를 기준으로 나눠야 하는가..?
 
-## Learn More
+- members.ts는 모든 리스트와 아이디별 정보를 추출할 때 사용 action은 Insert, Update, Delete 때 사용
 
-To learn more about Next.js, take a look at the following resources:
+### 문법이 달라서...
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- 추가 과제를 하면서 익숙해질 예정
